@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title> Christine Joy D. Golloso | Portfolio</title>
+
+  <!-- Fonts and icons loaded from the internet (you need to be online for these) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#home" class="logo"><i class="fa-solid fa-code"></i> My<span class="blue">Portfolio</span></a>
+      <nav id="navLinks" class="nav-links" aria-label="Main">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="icon-btn" id="themeBtn" aria-label="Switch dark or light mode"><i class="fa-solid fa-moon"></i></button>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu"><i class="fa-solid fa-bars"></i></button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text reveal">
+          <span class="pill"><span class="dot"></span> Welcome to my portfolio</span>
+          <h1>Hello, I’m <span class="blue">Christine Joy D. Golloso</span>.</h1>
+          <h2 class="role">Computer Science Student</h2>
+          <p>I am an aspiring tech enthusiast, eager to learn, create, and grow in the world of technology.</p>
+          <div class="btn-row">
+            <a href="#projects" class="btn btn-primary"><i class="fa-regular fa-folder-open"></i> View My Projects <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="#contact" class="btn btn-outline"><i class="fa-regular fa-envelope"></i> Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-photo reveal">
+          <div class="orbit"></div>
+          <div class="circle"></div>
+          <img src="images/selp.jpg" alt="Portrait of Christine Joy D. Golloso">
+          <span class="spark s1">✦</span>
+          <span class="spark s2">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+      <div class="container about-grid">
+        <img class="about-img reveal" src="images/laptop.png" alt="Laptop showing code">
+        <div class="reveal">
+          <h2 class="title">About <span class="blue">Me</span></h2>
+          <p>I am a Bachelor of Science in Computer Science student who is continuously learning and exploring the field of technology. Throughout my academic journey, I have gained exposure to programming, web development, and system development.</p>
+          <p>My goal is to grow both personally and professionally while preparing for future opportunities in the technology field.</p>
+        </div>
+        <div class="badges reveal">
+          <div class="card badge"><i class="fa-solid fa-graduation-cap"></i> BS Computer Science</div>
+          <div class="card badge"><i class="fa-solid fa-book-open"></i> College Student</div>
+          <div class="card badge"><i class="fa-solid fa-star"></i> Technology &amp; Personal Growth</div>
+          <div class="card badge"><i class="fa-solid fa-heart"></i> Willing to Learn</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== SKILLS ===== -->
+    <section id="skills">
+      <div class="container split">
+        <div class="side reveal">
+          <h2 class="title">My <span class="blue">Skills</span></h2>
+          <p>Technologies and tools I work with.</p>
+        </div>
+        <!-- To add a skill card, copy one whole <div class="card skill"> block -->
+        <div class="skill-grid reveal">
+          <div class="card skill">
+            <i class="fa-solid fa-code"></i>
+            <span>Programming</span>
+            <small>(Python)</small>
+          </div>
+          <div class="card skill">
+            <i class="fa-solid fa-globe"></i>
+            <span>Web Development</span>
+            <small>(HTML, CSS, JavaScript)</small>
+          </div>
+          <div class="card skill">
+            <i class="fa-solid fa-gear"></i>
+            <span>Development Tools</span>
+            <small>(VS Code)</small>
+          </div>
+          <div class="card skill">
+            <i class="fa-regular fa-lightbulb"></i>
+            <span>Soft Skills</span>
+            <small>(Communication, Problem-Solving)</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+<!-- ===== FEATURED PROJECT ===== -->
+    <section id="projects">
+      <div class="container split">
+        <div class="side reveal">
+          <h2 class="title">Featured <span class="blue">Project</span></h2>
+          <p>A project that showcases my learning and skills.</p>
+          <!-- Replace # with the link to your project or GitHub repository -->
+          <a href="#" class="btn btn-outline small">View Project <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <article class="card featured reveal">
+          <img src="images/Data Analytics App.png" alt="Screenshot of the SorSU CICT Data Analytics Application">
+          <div class="featured-body">
+            <h3>SorSU CICT Data Analytics Application</h3>
+            <p>A desktop data analytics app where you load a CSV file, prepare and explore the data, then run regression, classification, and clustering.</p>
+            <div class="tags"><span>Python</span><span>Data Analytics</span><span>Data Science</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== EDUCATION ===== -->
+    <section id="education">
+      <div class="container split">
+        <div class="side reveal">
+          <h2 class="title">Education</h2>
+          <p>My academic background.</p>
+        </div>
+        <div class="card edu reveal">
+          <i class="fa-solid fa-graduation-cap edu-icon"></i>
+          <div class="edu-main">
+            <h3>Bachelor of Science in Computer Science</h3>
+            <p>Sorsogon State University - Bulan Campus | CICT</p>
+            <p>2023 – Present</p>
+          </div>
+          <p class="edu-note">Currently enhancing my knowledge in programming, software development, and computer systems.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CERTIFICATIONS ===== -->
+    <section id="certifications">
+      <div class="container split">
+        <div class="side reveal">
+          <h2 class="title">Certifications &amp; Achievements</h2>
+          <p>My learning experiences.</p>
+          <!-- Replace # with a link to your certificates (for example, a Google Drive folder) -->
+          <a href="#" class="btn btn-outline small">View Certificates <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+        <div class="carousel reveal">
+          <button class="arrow left" id="prevBtn" aria-label="Previous certificates"><i class="fa-solid fa-chevron-left"></i></button>
+          <div class="track" id="track">
+            <figure class="card cert"><img src="images/Certificate_for_AI_Essentials_Theory_and_Practice.png" alt="Certificate for AI Essentials Theory and Practice"><figcaption>Certificate for AI Essentials Theory and Practice<br>(2026)</figcaption></figure>
+            <figure class="card cert"><img src="images/CSS Certificate.jpg" alt="CSS Certification"><figcaption>CSS Certification<br>(2024)</figcaption></figure>
+            <figure class="card cert"><img src="images/HTML Certificate.jpg" alt="HTML Certification"><figcaption>HTML Certification<br>(2024)</figcaption></figure>
+          </div>
+          <button class="arrow right" id="nextBtn" aria-label="Next certificates"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+      <div class="container split">
+        <div class="side reveal">
+          <h2 class="title">Let’s Connect!</h2>
+          <p>Feel free to reach out if you’d like to know more about my work or simply connect.</p>
+          <div class="socials">
+            <a href="mailto:christinejoygolloso05@example.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+            <a href="https://github.com/gollosochristinejoy-art" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+            <a href="https://linkedin.com/in/your-name" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          </div>
+        </div>
+        <form class="card form reveal" id="contactForm" novalidate>
+          <div class="form-row">
+            <input type="text" id="name" placeholder="Your Name" aria-label="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" aria-label="Your Email" required>
+          </div>
+          <textarea id="message" rows="4" placeholder="Your Message" aria-label="Your Message" required></textarea>
+          <button type="submit" class="btn btn-primary full"><i class="fa-solid fa-paper-plane"></i> Send Message</button>
+          <p id="formMsg" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <div class="container foot">
+      <p>&copy; 2026 [Your Name]. All Rights Reserved.</p>
+      <p>Designed with <span class="heart">♥</span> using HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
